@@ -56,3 +56,93 @@ Instalación de ParrotSec en una máquina virtual.
 
 ![Parrot OS](https://github.com/user-attachments/assets/e62cbe9a-62bf-47bd-926d-12a23c3ecec3)
 
+## **25 de Febrero del 2025**
+
+# Seguridad de Datos y Profundidad en la Protección
+
+## 1. Seguridad de los Datos según su Estado
+
+### En Proceso
+Son datos que están en la memoria RAM y deben ser protegidos contra ataques y accesos no autorizados.
+
+### En Reposo
+Datos almacenados en:
+- Bases de Datos (BD)
+- Discos Duros
+- Nube
+- On-Premise (servidores locales)
+
+Para protegerlos se pueden utilizar técnicas de encriptación como:
+- **Cifrado**
+- **Encoding**
+- **Hashing**
+
+## 2. Hashing
+- Es irreversible
+- Tiene una longitud fija
+- Se usa para verificar la integridad de los datos
+
+### Algoritmos de Hashing
+- **Checksum + MD5** (obsoleto para seguridad, pero útil en verificación de integridad)
+- **SHA-256 / SHA-512** (usados en seguridad y blockchain)
+- **Salting** (añadir una cadena aleatoria a una contraseña antes de hashearla para mayor seguridad)
+
+## 3. Datos Sensibles a Proteger
+- **PII** (Personal Identifiable Information - Información de Identificación Personal)
+- **Información de tarjetas de crédito**
+
+## 4. Regulaciones de Protección de Datos
+- **GDPR**: Protege datos de ciudadanos europeos
+- **HIPAA**: Regula datos de salud en EE.UU.
+- **SOX**: Protege datos financieros en EE.UU.
+- **PCI-DSS**: Seguridad en transacciones de tarjetas de crédito (Visa, Mastercard, Amex, Discover)
+- **LFPDP**: Protección de datos en México
+
+## 5. Métodos de Protección Adicionales
+- **Permisos de acceso**
+- **IAM (Identity and Access Management)**
+  - AWS IAM
+  - Azure IAM
+  - Google Cloud IAM
+- **Modelo de responsabilidad compartida**
+- **Principio de mínimo privilegio (Least Privilege)**
+
+## 6. Encoding
+Transforma la información en otro formato, como:
+- Binario
+- Octal
+- Hexadecimal
+- Base64
+- ASCII
+- Decimal
+
+## 7. Cifrado
+### Cifrado Simétrico
+Todos los participantes usan la misma llave para cifrar y descifrar.
+- **AES (Advanced Encryption Standard)** – usado en seguridad informática y comunicaciones seguras.
+- **DES (Data Encryption Standard)** – antiguo y obsoleto.
+- **ChaCha20** – rápido y seguro, usado en VPNs y aplicaciones móviles.
+
+### Cifrado Asimétrico
+Usa dos llaves: una pública para cifrar y una privada para descifrar.
+- **RSA** – popular en firmas digitales y protocolos de seguridad.
+- **ECC (Elliptic Curve Cryptography)** – más eficiente que RSA con claves más pequeñas.
+- **Diffie-Hellman** – para intercambiar claves de cifrado de forma segura.
+
+## 8. Seguridad en Tránsito
+Uso de **SSL/TLS** para proteger datos en tránsito.
+
+### Protocolos Seguros
+- **HTTPS**
+- **SSH**
+- **FTPS**
+- **SMTPS**
+- **POP3S**
+- **DNSSEC**
+- **LDAPS**
+
+### Ataques Comunes
+- **MITM (Man-in-the-Middle)** – Interceptación de comunicación.
+- **DNS Poisoning** – Manipulación de registros DNS.
+- **MAC Address Poisoning** – Suplantación de direcciones MAC.
+- **SSLCheck** – Verificación de seguridad SSL/TLS.
