@@ -56,7 +56,7 @@ Instalación de ParrotSec en una máquina virtual.
 
 ![Parrot OS](https://github.com/user-attachments/assets/e62cbe9a-62bf-47bd-926d-12a23c3ecec3)
 
-# Parcial 1
+# Parcial 2
 
 ## **25 de Febrero del 2025**
 
