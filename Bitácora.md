@@ -197,6 +197,45 @@ Uso de **SSL/TLS** para proteger datos en tránsito.
 - **MAC Address Poisoning** – Suplantación de direcciones MAC.
 - **SSLCheck** – Verificación de seguridad SSL/TLS.
 
+## 12 de marzo del 2024
+
+Como asegurar infraestructura de arquitectura de datos en la nube.
+
+La responsabildiad de la seguridad de la red en la nube es culpa del User (seguridad fisia)
+
+Arquitectura de 3 capas
+  - Presentation (Front)
+  - Business logic (Back)
+  - Almacenamiento de datos
+
+**VPC(Nube privada virtual)** espacio aisaldo en la nube de AWS que permite desplegar servicios de nube y mantenerlos aislados de otros usuario. Se basa en una sola región, no puede haber más de una VPC en una misma región o una misma VPC en diferentes regiones.
+
+Se puede dividir la VPC en diferentes subredes las cuales deben tener conexión con la red principal
+
+IP address outage
+
+IP elasticas, reservadas como publicas, estas 
+
+Elastic network interface
+
+**Security groups**
+
+Son los "fireworks", para detectar el flujo de datos entre los protocolos y administrarlos   
+
+Security group statefull, no hace falta definir una ruta de salida a uno que ya está pre definido hacia un destino.
+Significa que no se debe crear una regla de salida para que pueda responder por el mismo puerto que se conectó.
+
+**Network ACLs** 
+
+protege todos los recursos desplegados en x grupo de seguridad
+
+
+**Cómo proteger un recurso**
+
+Pasar enrutamiento, ACLs y Segurit group
+
+**Elastic Load Balancing (ELB)**
+
 ## 19 de marzo del 2024
 
 **Servicio de IAM**
