@@ -197,7 +197,7 @@ Uso de **SSL/TLS** para proteger datos en tránsito.
 - **MAC Address Poisoning** – Suplantación de direcciones MAC.
 - **SSLCheck** – Verificación de seguridad SSL/TLS.
 
-## 12 de marzo del 2024
+## 12 de marzo del 2025
 
 Como asegurar infraestructura de arquitectura de datos en la nube.
 
@@ -236,7 +236,7 @@ Pasar enrutamiento, ACLs y Segurit group
 
 **Elastic Load Balancing (ELB)**
 
-## 19 de marzo del 2024
+## 19 de marzo del 2025
 
 **Servicio de IAM**
 - Usuario: es el que debe saber a quién proporciona las credenciales.
@@ -280,3 +280,19 @@ consiste en el endurecimiento del sistema, con el fin de reducir y evitar las am
 **Logica de las politicas de IAM**
 
 **Amazon Cognito**
+
+## 30 de marzo del 2025
+
+![aws-academy-graduate-aws-academy-cloud-security-foundations](https://github.com/user-attachments/assets/9d5e16c7-2ee5-4f21-8005-79998ed83c37)
+
+## 4 de Abril del 2025
+
+Entrega de ECP32
+**Codigo**
+
+![image](https://github.com/user-attachments/assets/a24da1cf-fb38-4724-a947-ec10cfd3fed6)
+
+**Receptor de informacion**
+
+![image](https://github.com/user-attachments/assets/34551339-084b-4027-8103-c0bc28ed2b3f)
+
